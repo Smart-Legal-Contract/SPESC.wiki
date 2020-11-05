@@ -1,5 +1,3 @@
-## Getting Started
-
 * [Getting Started](https://github.com/Smart-Legal-Contract/SPESC/wiki)
     * [Introduction](https://github.com/Smart-Legal-Contract/SPESC/wiki#introduction)
     * [Background](https://github.com/Smart-Legal-Contract/SPESC/wiki#background)
@@ -8,8 +6,6 @@
     * [Parties and Terms](https://github.com/Smart-Legal-Contract/SPESC/wiki#parties-and-terms)
     * [Expressions](https://github.com/Smart-Legal-Contract/SPESC/wiki#expressions)
     * [Transactions](https://github.com/Smart-Legal-Contract/SPESC/wiki#transactions)
-
-## Instance
 * [Case Study](https://github.com/Smart-Legal-Contract/SPESC/wiki/Case-Study)
 	* [Case Study](https://github.com/Smart-Legal-Contract/SPESC/wiki/Case-Study#case-study)
 	* [Study Design](https://github.com/Smart-Legal-Contract/SPESC/wiki/Case-Study#study-design)
@@ -18,7 +14,4 @@
 * [Examples](https://github.com/Smart-Legal-Contract/SPESC/wiki/Examples)
 	* [Purchase](https://github.com/Smart-Legal-Contract/SPESC/wiki/Examples#purchase)
 	* [OnlineVoting](https://github.com/Smart-Legal-Contract/SPESC/wiki/Examples#onlinevoting)
-
-## Installtion
-
 * [Tools](https://github.com/Smart-Legal-Contract/SPESC/wiki/Tools)
