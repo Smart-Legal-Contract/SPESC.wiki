@@ -1,10 +1,10 @@
 # Documentation:
 
-  * [Tools](https://github.com/KangXi2333/Eureka-front-vue/wiki/Tools)
+  * [Tools](https://github.com/Smart-Legal-Contract/SPESC/wiki/Tools)
 
-  * [Examples](https://github.com/KangXi2333/Eureka-front-vue/wiki/Examples)
+  * [Examples](https://github.com/Smart-Legal-Contract/SPESC/wiki/Examples)
 
-  * [Case Study](https://github.com/KangXi2333/Eureka-front-vue/wiki/Case-Study)
+  * [Case Study](https://github.com/Smart-Legal-Contract/SPESC/wiki/Case-Study)
 
 # Introduction
 
