@@ -1,7 +1,6 @@
 ## Getting Started
 
 * [Getting Started](https://github.com/Smart-Legal-Contract/SPESC/wiki)
-    * [Documentation](https://github.com/Smart-Legal-Contract/SPESC/wiki#documentation)
     * [Introduction](https://github.com/Smart-Legal-Contract/SPESC/wiki#introduction)
     * [Background](https://github.com/Smart-Legal-Contract/SPESC/wiki#background)
 * [SPESC](https://github.com/Smart-Legal-Contract/SPESC/wiki#spesc)
